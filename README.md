@@ -1,2 +1,0 @@
-# Textgradeu-portal-
-Textgradeu
